@@ -1,0 +1,95 @@
+@import "variables.less";
+
+.form-field {
+    margin-bottom: 15px;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 7px;
+    color: @color-main;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.form-field input,
+.form-field textarea,
+.form-field select {
+    width: 100%;
+    padding: 12px 13px;
+    color: @color-text;
+    background: #fbfcfe;
+    border: 1px solid @color-border;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color @transition-main, box-shadow @transition-main;
+}
+
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus {
+    border-color: @color-accent;
+    box-shadow: 0 0 0 3px rgba(26,168,155,.1);
+}
+
+.form-field textarea {
+    min-height: 115px;
+    resize: vertical;
+}
+
+.form-error {
+    display: block;
+    margin-top: 5px;
+    color: @color-danger;
+    font-size: 11px;
+}
+
+.form-note {
+    color: @color-muted;
+    font-size: 12px;
+}
+
+.auth-switch {
+    position: relative;
+    display: flex;
+    padding: 4px;
+    background: #edf2f7;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.auth-switch-indicator {
+    position: absolute;
+    top: 4px;
+    bottom: 4px;
+    left: 4px;
+    width: calc(50% - 4px);
+    background: @color-white;
+    border-radius: 9px;
+    box-shadow: 0 2px 8px rgba(20,43,74,.1);
+    transition: left .35s ease;
+}
+
+.auth-switch.register .auth-switch-indicator {
+    left: 50%;
+}
+
+.auth-switch button {
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    padding: 10px;
+    color: @color-muted;
+    background: transparent;
+    border: 0;
+    font-weight: 700;
+}
+
+.auth-switch button.active {
+    color: @color-main;
+}
+
+.auth-form-wrapper {
+    overflow: hidden;
+    transition: height .35s ease;
+}

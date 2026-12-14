@@ -1,0 +1,14 @@
+{
+    "name": "granthub",
+    "version": "1.0.0",
+    "description": "Учебный проект GrantHub",
+    "scripts": {
+        "build": "grunt",
+        "dev": "grunt dev"
+    },
+    "devDependencies": {
+        "grunt": "^1.6.1",
+        "grunt-contrib-less": "^3.0.0",
+        "grunt-contrib-watch": "^1.1.0"
+    }
+}

@@ -1,0 +1,138 @@
+@import "variables.less";
+
+.cta-band {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 34px;
+    color: @color-white;
+    background: @color-main;
+    border-radius: @radius-large;
+}
+
+.cta-band h2 {
+    margin: 0 0 7px;
+    font-size: 25px;
+}
+
+.cta-band p {
+    margin: 0;
+    color: #cbd8e6;
+}
+
+.testimonial {
+    padding: 25px;
+    background: @color-white;
+    border: 1px solid @color-border;
+    border-radius: @radius-main;
+}
+
+.testimonial p {
+    margin: 0 0 15px;
+    color: #536176;
+    font-size: 14px;
+}
+
+.testimonial strong {
+    color: @color-main;
+}
+
+.faq-list {
+    max-width: 850px;
+}
+
+.faq-item {
+    margin-bottom: 10px;
+    background: @color-white;
+    border: 1px solid @color-border;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.faq-question {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 17px 20px;
+    color: @color-main;
+    background: transparent;
+    border: 0;
+    text-align: left;
+    font-weight: 700;
+}
+
+.faq-question:hover {
+    color: @color-accent-dark;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 20px 18px;
+    color: @color-muted;
+    font-size: 14px;
+}
+
+.site-footer {
+    padding: 42px 0 25px;
+    color: #c6d2df;
+    background: #10243d;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 35px;
+}
+
+.site-footer h3 {
+    margin: 0 0 12px;
+    color: @color-white;
+    font-size: 15px;
+}
+
+.site-footer p,
+.site-footer a {
+    color: #aebdce;
+    font-size: 13px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.site-footer a:hover {
+    color: #70d7ca;
+}
+
+.footer-bottom {
+    margin-top: 30px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,.12);
+    color: #8294a8;
+    font-size: 11px;
+}
+
+@media (max-width: 680px) {
+    .cta-band {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+}
+
+.feature-card-hover {
+    border-color: #b9e6df;
+    box-shadow: 0 12px 30px rgba(20,43,74,.08);
+    transform: translateY(-3px);
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}

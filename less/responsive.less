@@ -1,0 +1,159 @@
+@import "variables.less";
+
+@media (max-width: 900px) {
+    .main-nav {
+        gap: 15px;
+    }
+
+    .header-actions .btn {
+        display: none;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr .75fr;
+        gap: 25px;
+    }
+
+    .catalog-layout {
+        grid-template-columns: 230px 1fr;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 680px) {
+    .container {
+        width: min(100% - 28px, @container-width);
+    }
+
+    .section {
+        padding: 52px 0;
+    }
+
+    .header-inner {
+        min-height: 68px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-nav {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: 0;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 20px 17px;
+        background: @color-white;
+        border-bottom: 1px solid @color-border;
+    }
+
+    .main-nav.open {
+        display: flex;
+    }
+
+    .main-nav a {
+        padding: 12px 4px;
+    }
+
+    .header-actions {
+        margin-left: auto;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-visual {
+        min-height: 190px;
+    }
+
+    .image-placeholder {
+        min-height: 150px;
+    }
+
+    .stats-row {
+        gap: 10px;
+    }
+
+    .stat-item {
+        padding-left: 10px;
+    }
+
+    .stat-item strong {
+        font-size: 20px;
+    }
+
+    .stat-item span {
+        font-size: 10px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .catalog-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-panel {
+        padding: 17px;
+    }
+
+    .catalog-top {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        min-height: 0;
+    }
+
+    .service-card-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .service-card-bottom .btn {
+        width: 100%;
+    }
+
+    .service-card-actions {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .service-card-actions .btn {
+        width: 100%;
+    }
+
+    .cart-panel {
+        padding: 18px;
+    }
+
+    .modal-window {
+        padding: 25px 20px;
+    }
+}

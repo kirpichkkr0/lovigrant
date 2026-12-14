@@ -1,0 +1,55 @@
+// Глобальные переменные проекта
+@font-face {
+    font-family: 'Dela Gothic One';
+    src: url("../media/fonts/DelaGothicOne-Regular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Montserrat-Bold';
+    src: url("../media/fonts/Montserrat-Bold.otf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+@color-main: #142b4a;
+@color-main-light: #203f66;
+@color-accent: #1aa89b;
+@color-accent-dark: #13877e;
+@color-orange: #f0a34a;
+@color-text: #748297;
+@color-muted: #748297;
+@color-bg: #f4f7fb;
+@color-white: #ffffff;
+@color-border: #e2e8f0;
+@color-danger: #d9534f;
+
+@font-main: 'Dela Gothic One', sans-serif;
+@font-secondary: 'Montserrat-Bold', sans-serif;
+
+// Повторно используемые примеси для текста на светлых и тёмных поверхностях.
+.text-main() {
+    color: @color-main;
+}
+
+.text-muted() {
+    color: @color-muted;
+}
+
+.text-light() {
+    color: @color-white;
+}
+
+.font-secondary() {
+    font-family: @font-secondary;
+}
+
+.font-display() {
+    font-family: @font-main;
+}
+@container-width: 1180px;
+@radius-small: 10px;
+@radius-main: 18px;
+@radius-large: 26px;
+@shadow-card: 0 12px 35px rgba(20, 43, 74, 0.08);
+@transition-main: 0.25s ease;
