@@ -1,3 +1,4 @@
+// Подвал с контактами и ссылками на страницы.
 Vue.component('site-footer', {
     template: `
         <footer class="site-footer">

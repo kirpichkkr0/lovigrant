@@ -1,3 +1,4 @@
+// Панель передаёт выбранные фильтры странице каталога.
 Vue.component('filter-panel', {
     props: ['filters', 'options'],
     template: `
@@ -45,7 +46,7 @@ Vue.component('filter-panel', {
             <div class="filter-group">
                 <label>Стоимость, ₽</label>
                 <input type="number" min="0" placeholder="От" :value="filters.priceFrom" @input="change('priceFrom', $event.target.value)">
-                <input class="price-to" type="number" min="0" placeholder="До" :value="filters.priceTo" @input="change('priceTo', $event.target.value)">
+                <input type="number" min="0" placeholder="До" :value="filters.priceTo" @input="change('priceTo', $event.target.value)">
             </div>
             <div class="filter-group">
                 <label class="filter-check">
@@ -53,10 +54,11 @@ Vue.component('filter-panel', {
                     Только популярные
                 </label>
             </div>
-            <button class="btn btn-outline filter-reset" type="button" @click="$emit('reset')">Сбросить фильтры</button>
+            <button class="btn btn-outline" type="button" @click="$emit('reset')">Сбросить фильтры</button>
         </aside>
     `,
     methods: {
+        // Передаём название поля и его новое значение в каталог.
         change: function (field, value) {
             this.$emit('change', field, value);
         }

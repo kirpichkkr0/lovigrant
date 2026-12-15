@@ -12,11 +12,11 @@
     font-weight: normal;
     font-style: normal;
 }
+
+// Цвета сайта.
 @color-main: #142b4a;
-@color-main-light: #203f66;
 @color-accent: #1aa89b;
 @color-accent-dark: #13877e;
-@color-orange: #f0a34a;
 @color-text: #748297;
 @color-muted: #748297;
 @color-bg: #f4f7fb;
@@ -27,28 +27,28 @@
 @font-main: 'Dela Gothic One', sans-serif;
 @font-secondary: 'Montserrat-Bold', sans-serif;
 
-// Повторно используемые примеси для текста на светлых и тёмных поверхностях.
+// Тёмный текст для заголовков и полей.
 .text-main() {
     color: @color-main;
 }
 
+// Менее заметный текст для пояснений.
 .text-muted() {
     color: @color-muted;
 }
 
-.text-light() {
-    color: @color-white;
-}
-
+// Шрифт обычного текста и кнопок.
 .font-secondary() {
     font-family: @font-secondary;
 }
 
+// Шрифт заголовков.
 .font-display() {
     font-family: @font-main;
 }
+
+// Ширина страницы, скругления, тень и время переходов.
 @container-width: 1180px;
-@radius-small: 10px;
 @radius-main: 18px;
 @radius-large: 26px;
 @shadow-card: 0 12px 35px rgba(20, 43, 74, 0.08);

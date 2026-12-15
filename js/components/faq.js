@@ -1,4 +1,6 @@
+// Вопросы и ответы на главной странице.
 Vue.component('faq-list', {
+    // Здесь можно добавить новые вопросы и ответы.
     data: function () {
         return {
             questions: [

@@ -1,3 +1,4 @@
+// Каталог с фильтрами, корзиной и карточками услуг.
 var ServicesPage = {
     template: `
         <div>
@@ -11,7 +12,7 @@ var ServicesPage = {
             <section class="section">
                 <div class="container catalog-layout">
                     <filter-panel :filters="filters" :options="options" @change="changeFilter" @reset="resetFilters"></filter-panel>
-                    <div class="catalog-content">
+                    <div>
                         <cart-panel></cart-panel>
 
                         <div class="catalog-top">

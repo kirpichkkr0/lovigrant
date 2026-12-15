@@ -1,4 +1,6 @@
+// Шапка сайта с навигацией и личным кабинетом.
 Vue.component('site-header', {
+    // Запоминаем, какие меню открыты.
     data: function () {
         return {
             profileMenuOpen: false,

@@ -1,3 +1,4 @@
+// Главная страница с популярными услугами и вопросами.
 var HomePage = {
     template: `
         <div>
@@ -5,7 +6,7 @@ var HomePage = {
                 <div class="container hero-grid">
                     <div>
                         <span class="hero-label">Экспертная поддержка научных инициатив</span>
-                        <h1 white class="white">От научной идеи – <br> к грантовому финансированию</h1>
+                        <h1 class="white">От научной идеи – <br> к грантовому финансированию</h1>
                         <p>Находите специалистов для подготовки заявок, аудита проектов и сопровождения на конкурсах научных и инновационных фондов.</p>
                         <div class="hero-actions">
                             <router-link class="btn btn-primary" to="/services">Подобрать услугу</router-link>
@@ -14,7 +15,7 @@ var HomePage = {
                         <div class="stats-row">
                             <div class="white stat-item"><strong>24</strong><span>услуги в каталоге</span></div>
                             <div class="white stat-item"><strong>7+</strong><span>типов фондов</span></div>
-                            <div class="white stat-item "><strong>3</strong><span>формата поддержки</span></div>
+                            <div class="white stat-item"><strong>3</strong><span>формата поддержки</span></div>
                         </div>
                     </div>
 
@@ -114,7 +115,9 @@ var HomePage = {
     `,
 
     computed: {
+        // Показываем на главной до четырёх популярных услуг.
         popularServices() {
+            // Проверяем каждую услугу из общего списка.
             return this.$root.services.filter(function (item) {
                 return item.popular;
             }).slice(0, 4);

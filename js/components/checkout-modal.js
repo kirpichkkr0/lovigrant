@@ -1,7 +1,7 @@
 // Компонент демонстрационного окна оформления заказа.
 Vue.component('checkout-modal', {
     template: `
-        <div class="modal-backdrop checkout-backdrop" v-if="$root.checkoutModalOpen" @click.self="$root.closeCheckout()">
+        <div class="modal-backdrop" v-if="$root.checkoutModalOpen" @click.self="$root.closeCheckout()">
             <div class="modal-window checkout-window" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
                 <button class="modal-close" type="button" @click="$root.closeCheckout()" aria-label="Закрыть">
                     <img src="media/icons/close.svg" width="18" height="18" alt="">

@@ -1,6 +1,6 @@
-
 // Логика фильтрации услуг каталога
 var serviceFilters = {
+    // Храним выбранные фильтры и варианты для списков.
     data: function () {
         return {
             filters: {
@@ -24,20 +24,24 @@ var serviceFilters = {
         };
     },
 
+    // При открытии каталога заполняем списки фильтров.
     created: function () {
         this.makeOptions();
     },
 
     watch: {
+        // Обновляем списки, если услуги загрузились после открытия каталога.
         '$root.services': function () {
             this.makeOptions();
         }
     },
 
     computed: {
+        // Оставляем услуги, которые подходят под все выбранные условия.
         filteredServices: function () {
             var self = this;
 
+            // Проверяем каждую услугу из общего списка.
             return this.$root.services.filter(function (item) {
                 var text = item.title + ' ' + item.description + ' ' +
                     item.fund + ' ' + item.science + ' ' + item.tags.join(' ');
@@ -69,6 +73,7 @@ var serviceFilters = {
     },
 
     methods: {
+        // Собираем варианты для выпадающих списков без повторений.
         makeOptions: function () {
             var list = this.$root.services;
             var types = [];
@@ -99,10 +104,12 @@ var serviceFilters = {
             this.options.formats = formats;
         },
 
+        // Меняем только тот фильтр, который выбрал пользователь.
         changeFilter: function (field, value) {
             this.filters[field] = value;
         },
 
+        // Сбрасываем поля поиска и снова показываем весь каталог.
         resetFilters: function () {
             this.filters = {
                 search: '',

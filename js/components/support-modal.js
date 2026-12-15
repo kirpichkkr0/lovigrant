@@ -1,4 +1,6 @@
+// Форма обращения в поддержку.
 Vue.component('support-modal', {
+    // Храним текст обращения и данные пользователя.
     data: function () {
         return {
             name: '',
@@ -10,11 +12,13 @@ Vue.component('support-modal', {
         };
     },
     computed: {
+        // Берём состояние окна из главного приложения.
         opened: function () {
             return this.$root.supportModalOpen;
         }
     },
     watch: {
+        // Подставляем в форму текст из выбранной карточки.
         '$root.supportPrefill': function (value) {
             if (value) {
                 this.messageText = value;
@@ -55,7 +59,7 @@ Vue.component('support-modal', {
                         <textarea id="support-message" v-model.trim="messageText" placeholder="Расскажите о вашем проекте и задаче..."></textarea>
                         <span class="form-error" v-if="errors.messageText">{{ errors.messageText }}</span>
                     </div>
-                    <button class="btn btn-primary form-submit" type="submit">Отправить обращение</button>
+                    <button class="btn btn-primary" type="submit">Отправить обращение</button>
                     <div class="modal-message" v-if="notice">{{ notice }}</div>
                     <p class="form-note">Демонстрационная форма: обращение не отправляется на сервер.</p>
                 </form>
@@ -63,6 +67,7 @@ Vue.component('support-modal', {
         </div>
     `,
     methods: {
+        // Проверяем имя, почту и длину обращения.
         submitSupport: function () {
             this.errors = {};
 

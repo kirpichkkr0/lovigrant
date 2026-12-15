@@ -1,3 +1,4 @@
+// Одна карточка услуги для главной страницы и каталога.
 Vue.component('service-card', {
     props: ['service'],
     template: `
@@ -11,7 +12,7 @@ Vue.component('service-card', {
             </div>
             <h3>{{ service.title }}</h3>
             <p>{{ service.description }}</p>
-            <div class="service-info">
+            <div>
                 <span>Фонд: {{ service.fund }}</span>
                 <span>Отрасль: {{ service.science }}</span>
                 <span>Этап: {{ service.stage }}</span>
@@ -37,6 +38,7 @@ Vue.component('service-card', {
         </article>
     `,
     methods: {
+        // Передаём услугу из карточки в общую корзину.
         addToCart: function () {
             this.$root.addToCart(this.service);
         }

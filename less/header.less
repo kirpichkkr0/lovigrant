@@ -1,5 +1,6 @@
 @import "variables.less";
 
+// Закрепляем шапку сверху при прокрутке.
 .site-header {
     position: sticky;
     z-index: 20;
@@ -9,6 +10,7 @@
     backdrop-filter: blur(12px);
 }
 
+// Располагаем логотип, меню и личный кабинет в ряд.
 .header-inner {
     display: flex;
     align-items: center;
@@ -17,6 +19,7 @@
     gap: 24px;
 }
 
+// Логотип в шапке и подвале.
 .logo {
     display: flex;
     align-items: center;
@@ -29,17 +32,7 @@
     margin: 10px;
 }
 
-.logo-mark {
-    display: grid;
-    width: 38px;
-    height: 38px;
-    place-items: center;
-    color: @color-white;
-    background: @color-accent;
-    border-radius: 12px;
-    font-size: 20px;
-}
-
+// Ссылки на страницы сайта.
 .main-nav {
     display: flex;
     align-items: center;
@@ -55,6 +48,7 @@
     transition: color @transition-main;
 }
 
+// Рисуем линию под ссылкой и раскрываем её слева направо.
 .main-nav a:after {
     position: absolute;
     right: 0;
@@ -78,16 +72,12 @@
     transform: scaleX(1);
 }
 
-.header-actions {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
+// Относительно блока профиля размещаем выпадающее меню.
 .profile-wrap {
     position: relative;
 }
 
+// Список действий личного кабинета.
 .profile-menu {
     position: absolute;
     top: calc(100% + 13px);
@@ -117,13 +107,12 @@
     background: #eaf8f6;
 }
 
+// На большом экране кнопка меню скрыта.
 .menu-toggle {
     display: none;
     width: 44px;
     height: 44px;
-    color: @color-main;
     background: @color-bg;
     border: 0;
     border-radius: 10px;
-    font-size: 22px;
 }

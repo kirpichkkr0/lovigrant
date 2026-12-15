@@ -1,3 +1,4 @@
+// Собираем стили один раз или следим за изменениями в режиме dev.
 module.exports = function (grunt) {
     grunt.initConfig({
         less: {

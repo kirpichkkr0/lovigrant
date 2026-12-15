@@ -1,4 +1,6 @@
+// Окно входа и регистрации.
 Vue.component('auth-modal', {
+    // Храним поля формы и ошибки проверки.
     data() {
         return {
             mode: 'login',
@@ -11,11 +13,13 @@ Vue.component('auth-modal', {
         };
     },
     computed: {
+        // Берём состояние окна из главного приложения.
         opened() {
             return this.$root.authModalOpen;
         }
     },
     watch: {
+        // Выбираем форму, которую открыли из личного кабинета.
         '$root.authMode'(value) {
             this.mode = value;
             this.message = '';
@@ -56,7 +60,7 @@ Vue.component('auth-modal', {
                         <input id="auth-confirm" type="password" v-model="confirmPassword" placeholder="Повторите пароль">
                         <span class="form-error" v-if="errors.confirmPassword">{{ errors.confirmPassword }}</span>
                     </div>
-                    <button class="btn btn-primary form-submit" type="submit">{{ mode === 'login' ? 'Войти' : 'Зарегистрироваться' }}</button>
+                    <button class="btn btn-primary" type="submit">{{ mode === 'login' ? 'Войти' : 'Зарегистрироваться' }}</button>
                     <div class="modal-message" v-if="message">{{ message }}</div>
                     <p class="form-note">Демонстрационная форма: данные не отправляются на сервер.</p>
                 </form>
@@ -64,11 +68,13 @@ Vue.component('auth-modal', {
         </div>
     `,
     methods: {
+        // При смене формы убираем старые ошибки и сообщение.
         setMode(mode) {
             this.mode = mode;
             this.message = '';
             this.errors = {};
         },
+        // Проверяем поля входа или регистрации без отправки на сервер.
         submitForm() {
             this.errors = {};
 

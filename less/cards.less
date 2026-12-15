@@ -1,5 +1,6 @@
 @import "variables.less";
 
+// Слева фильтры, справа корзина и услуги.
 .catalog-layout {
     display: grid;
     grid-template-columns: 265px 1fr;
@@ -7,6 +8,7 @@
     gap: 25px;
 }
 
+// Блок фильтров каталога.
 .filter-panel {
     padding: 22px;
     background: @color-white;
@@ -20,6 +22,7 @@
     font-size: 18px;
 }
 
+// Подпись и поле одного фильтра.
 .filter-group {
     margin-bottom: 19px;
 }
@@ -50,6 +53,7 @@
     box-shadow: 0 0 0 3px rgba(26,168,155,.1);
 }
 
+// Флажок «Только популярные».
 .filter-check {
     display: flex !important;
     align-items: center;
@@ -65,6 +69,7 @@
     accent-color: @color-accent;
 }
 
+// Количество найденных услуг над карточками.
 .catalog-top {
     display: flex;
     align-items: center;
@@ -79,12 +84,14 @@
     font-size: 14px;
 }
 
+// Сетка услуг на главной и в каталоге.
 .service-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 18px;
 }
 
+// Карточка услуги и плавное изменение тени и положения.
 .service-card {
     display: flex;
     min-height: 315px;
@@ -96,12 +103,14 @@
     transition: transform @transition-main, box-shadow @transition-main, border-color @transition-main;
 }
 
+// При наведении поднимаем карточку на 4 пикселя.
 .service-card:hover {
     border-color: #c8e9e4;
     box-shadow: @shadow-card;
     transform: translateY(-4px);
 }
 
+// Тип услуги и отметка популярности.
 .service-card-top {
     display: flex;
     align-items: center;
@@ -110,6 +119,7 @@
     margin-bottom: 15px;
 }
 
+// Подпись с типом услуги.
 .service-type {
     padding: 5px 9px;
     color: @color-accent-dark;
@@ -119,6 +129,7 @@
     font-weight: 700;
 }
 
+// Отметка популярной услуги.
 .service-popular {
     color: #a56a1e;
     font-size: 11px;
@@ -138,6 +149,7 @@
     font-size: 13px;
 }
 
+// Список тегов под описанием.
 .service-tags {
     display: flex;
     flex-wrap: wrap;
@@ -153,6 +165,7 @@
     font-size: 10px;
 }
 
+// Цена и кнопки внизу карточки.
 .service-card-bottom {
     display: flex;
     align-items: end;
@@ -163,6 +176,7 @@
     border-top: 1px solid @color-border;
 }
 
+// Цена и срок выполнения услуги.
 .service-price strong {
     display: block;
     color: @color-main;
@@ -174,6 +188,7 @@
     font-size: 11px;
 }
 
+// Сообщение, если по фильтрам ничего не найдено.
 .empty-state {
     grid-column: 1 / -1;
     padding: 45px 20px;
@@ -185,6 +200,8 @@
 }
 
 /* Корзина комбо */
+
+// Корзина в верхней части каталога.
 .cart-panel {
     .text-main();
     margin-bottom: 24px;
@@ -195,6 +212,7 @@
     box-shadow: @shadow-card;
 }
 
+// Заголовок корзины и счётчик.
 .cart-heading {
     display: flex;
     align-items: center;
@@ -213,6 +231,7 @@
     font-size: 22px;
 }
 
+// Число выбранных услуг.
 .cart-count {
     padding: 7px 12px;
     color: @color-accent-dark;
@@ -222,6 +241,7 @@
     font-weight: 700;
 }
 
+// Подсказка для пустой корзины.
 .cart-empty {
     padding: 18px;
     color: @color-muted;
@@ -230,12 +250,14 @@
     font-size: 13px;
 }
 
+// Список выбранных услуг.
 .cart-items {
     display: flex;
     flex-direction: column;
     gap: 9px;
 }
 
+// Название, цена и удаление одной услуги.
 .cart-item {
     display: flex;
     align-items: center;
@@ -261,22 +283,21 @@
     font-size: 12px;
 }
 
+// Кнопка удаления услуги.
 .cart-remove {
     flex: 0 0 32px;
     width: 32px;
     height: 32px;
-    color: @color-muted;
     background: #f1f4f8;
     border: 0;
     border-radius: 50%;
-    font-size: 20px;
 }
 
 .cart-remove:hover {
-    color: @color-white;
     background: @color-danger;
 }
 
+// Подсвечиваем условия скидки, которые уже выполнены.
 .cart-discount-info {
     display: flex;
     flex-wrap: wrap;
@@ -298,6 +319,7 @@
     font-weight: 700;
 }
 
+// Сумма до скидки, скидка и итог к оплате.
 .cart-total {
     display: flex;
     flex-direction: column;
@@ -332,11 +354,13 @@
     font-size: 21px;
 }
 
+// Кнопка оформления заказа.
 .cart-checkout {
     width: 100%;
     margin-top: 18px;
 }
 
+// Отключаем эффект наведения у недоступных кнопок.
 .cart-checkout:disabled,
 .service-card-actions .btn:disabled {
     cursor: not-allowed;
@@ -344,6 +368,7 @@
     transform: none;
 }
 
+// Кнопки «Подробнее» и «Добавить в корзину».
 .service-card-actions {
     display: flex;
     flex-wrap: wrap;

@@ -1,6 +1,6 @@
-
 // Управление корзиной и оформлением заказа
 var cartMixin = {
+    // Храним выбранные услуги и состояние окна оплаты.
     data() {
         return {
             cart: [],
@@ -70,6 +70,7 @@ var cartMixin = {
 
         // Удаление услуги
         removeFromCart(serviceId) {
+            // Оставляем услуги с другими id.
             this.cart = this.cart.filter(function isNotRemoved(item) {
                 return item.id !== serviceId;
             });

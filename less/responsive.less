@@ -1,12 +1,10 @@
 @import "variables.less";
 
+// На небольших экранах уменьшаем отступы и число колонок.
 @media (max-width: 900px) {
+    // Сближаем пункты навигации, чтобы они поместились в шапке.
     .main-nav {
         gap: 15px;
-    }
-
-    .header-actions .btn {
-        display: none;
     }
 
     .hero-grid {
@@ -27,15 +25,13 @@
     }
 }
 
+// На телефоне ставим блоки друг под другом.
 @media (max-width: 680px) {
-    .container {
-        width: calc(100% - 40px);
-    }
-
     .section {
         padding: 52px 0;
     }
 
+    // Оставляем место между логотипом и кнопками.
     .header-inner {
         min-height: 76px;
         gap: 12px;
@@ -54,12 +50,14 @@
         white-space: nowrap;
     }
 
+    // Показываем кнопку мобильного меню.
     .menu-toggle {
         display: grid;
         place-items: center;
         flex-shrink: 0;
     }
 
+    // Скрываем ссылки до нажатия кнопки меню.
     .main-nav {
         position: absolute;
         top: 100%;
@@ -74,6 +72,7 @@
         border-bottom: 1px solid @color-border;
     }
 
+    // Vue добавляет open при нажатии на меню.
     .main-nav.open {
         display: flex;
     }
@@ -88,6 +87,7 @@
         padding: 12px;
     }
 
+    // Кнопки баннера и карточек ставим в одну колонку.
     .hero-actions,
     .service-card-actions {
         display: grid;
@@ -95,6 +95,7 @@
         gap: 16px;
     }
 
+    // Делаем кнопки широкими, чтобы по ним было удобно нажимать.
     .hero-actions .btn,
     .service-card-actions .btn,
     .cta-band .btn,
@@ -105,6 +106,7 @@
         text-align: center;
     }
 
+    // Уменьшаем баннер и размер заголовка.
     .hero {
         padding: 55px 0;
     }
@@ -118,14 +120,7 @@
         grid-template-columns: minmax(0, 1fr);
     }
 
-    .hero-visual {
-        min-height: 190px;
-    }
-
-    .image-placeholder {
-        min-height: 150px;
-    }
-
+    // Умещаем три показателя в одной строке.
     .stats-row {
         gap: 10px;
     }
@@ -142,6 +137,7 @@
         font-size: 10px;
     }
 
+    // Перестраиваем сетки в одну колонку.
     .feature-grid {
         grid-template-columns: 1fr;
     }
@@ -163,10 +159,7 @@
         flex-direction: column;
     }
 
-    .service-grid {
-        grid-template-columns: 1fr;
-    }
-
+    // Цена и кнопки располагаются друг под другом.
     .service-card {
         min-height: 0;
     }

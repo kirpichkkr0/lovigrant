@@ -1,3 +1,4 @@
+// Страница с описанием платформы.
 var AboutPage = {
     template: `
         <div>

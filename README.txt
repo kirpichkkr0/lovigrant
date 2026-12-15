@@ -14,7 +14,7 @@
 - js/router.js — четыре простых маршрута: главная, каталог, о платформе, контакты.
 - js/components/ — компоненты сайта и их шаблоны.
 - js/pages/ — страницы сайта и их шаблоны.
-- js/effects/jquery-effects.js — эффекты jQuery для FAQ и карточек.
+- js/effects/jquery-effects.js — плавное раскрытие ответов в FAQ через jQuery.
 - less/variables.less — общие переменные LESS.
 - less/style.less — главный LESS-файл, который подключает остальные стили.
 - css/style.css — пустой файл для результата компиляции LESS.

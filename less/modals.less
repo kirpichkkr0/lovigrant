@@ -1,64 +1,71 @@
 @import "variables.less";
-.modal-backdrop { 
+
+// Затемняем страницу и ставим окно по центру.
+.modal-backdrop {
     position: fixed;
-     z-index: 100;
+    z-index: 100;
     inset: 0;
-    display: flex; 
-    align-items: center; 
+    display: flex;
+    align-items: center;
     justify-content: center;
-     padding: 20px; 
-     background: rgba(11,25,43,.62); 
-    }
+    padding: 20px;
+    background: rgba(11,25,43,.62);
+}
+
+// Общие размеры и прокрутка всплывающих окон.
 .modal-window {
-    position: relative; 
-    width: min(100%, 470px); 
-    max-height: 90vh; 
-    overflow-y: auto; 
-    padding: 30px; 
-    background: @color-white; 
-    border-radius: 22px; 
-    box-shadow: 0 25px 70px rgba(0,0,0,.2); 
+    position: relative;
+    width: min(100%, 470px);
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 30px;
+    background: @color-white;
+    border-radius: 22px;
+    box-shadow: 0 25px 70px rgba(0,0,0,.2);
 }
-.modal-window h2 { 
-    margin: 0 0 7px; 
-    color: @color-main; 
-    font-size: 25px; 
+.modal-window h2 {
+    margin: 0 0 7px;
+    color: @color-main;
+    font-size: 25px;
 }
-.modal-window > p { 
-    margin: 0 0 22px; 
-    color: @color-muted; 
-    font-size: 13px; 
-}
-.modal-close { position: absolute; 
-    top: 13px; 
-    right: 14px; 
-    width: 34px; 
-    height: 34px; 
-    color: @color-muted; 
-    background: #f1f4f8; 
-    border: 0; 
-    border-radius: 50%; 
-    font-size: 20px; 
-    transition: color @transition-main, background @transition-main;
- }
-.modal-close:hover { 
-    color: @color-white; 
-    background: @color-main; 
-}
-.modal-message { 
-    margin-top: 13px; 
-    padding: 10px 12px; 
-    color: @color-accent-dark; 
-    background: #e9f8f5; 
-    border-radius: 9px; 
-    font-size: 12px; 
+.modal-window > p {
+    margin: 0 0 22px;
+    color: @color-muted;
+    font-size: 13px;
 }
 
+// Кнопка закрытия в правом верхнем углу.
+.modal-close {
+    position: absolute;
+    top: 13px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+    background: #f1f4f8;
+    border: 0;
+    border-radius: 50%;
+    transition: background @transition-main;
+}
+.modal-close:hover {
+    background: @color-main;
+}
 
+// Сообщение после проверки формы.
+.modal-message {
+    margin-top: 13px;
+    padding: 10px 12px;
+    color: @color-accent-dark;
+    background: #e9f8f5;
+    border-radius: 9px;
+    font-size: 12px;
+}
+
+// Окно оформления заказа.
 .checkout-window {
     text-align: center;
 }
 
+// Индикатор и текст ожидания оплаты.
 .payment-loader {
     display: flex;
     align-items: center;
@@ -77,6 +84,7 @@
     font-size: 11px;
 }
 
+// Выделяем верхнюю часть кольца, чтобы было видно вращение.
 .payment-spinner {
     display: block;
     width: 48px;
@@ -87,8 +95,9 @@
     animation: payment-spin .8s linear infinite;
 }
 
+// За один цикл делаем полный оборот.
 @keyframes payment-spin {
     to {
         transform: rotate(360deg);
-    }
+}
 }

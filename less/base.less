@@ -37,26 +37,29 @@ img {
     max-width: 100%;
 }
 
+// Ограничиваем ширину страницы и оставляем поля по бокам.
 .container {
     width: min(@container-width, calc(100% - 40px));
     margin: 0 auto;
 }
 
+// Вертикальные отступы между разделами.
 .section {
     padding: 76px 0;
 }
 
+// Белый фон для отдельных разделов.
 .section-white {
     background: @color-white;
 }
 
 h1,
 h2,
-h3,
-h4 {
+h3 {
     .font-display();
 }
 
+// Заголовок и пояснение в начале раздела.
 .section-heading {
     max-width: 720px;
     margin-bottom: 34px;
@@ -74,6 +77,7 @@ h4 {
     .text-muted();
 }
 
+// Короткая подпись над заголовком.
 .eyebrow {
     display: inline-block;
     margin-bottom: 13px;
@@ -84,6 +88,7 @@ h4 {
     text-transform: uppercase;
 }
 
+// Общие размеры и плавные переходы для кнопок.
 .btn {
     display: inline-flex;
     align-items: center;
@@ -101,6 +106,7 @@ h4 {
     transform: translateY(-2px);
 }
 
+// Основная бирюзовая кнопка.
 .btn-primary {
     color: @color-white;
     background: @color-accent;
@@ -112,6 +118,7 @@ h4 {
     box-shadow: 0 11px 22px rgba(26,168,155,.26);
 }
 
+// Кнопка с рамкой.
 .btn-outline {
     color: @color-main;
     background: transparent;
@@ -124,6 +131,7 @@ h4 {
     border-color: @color-main;
 }
 
+// Светлая кнопка на тёмном фоне.
 .btn-light {
     color: @color-main;
     background: @color-white;
@@ -134,10 +142,7 @@ h4 {
     background: @color-accent;
 }
 
-.text-link {
-    color: @color-accent-dark;
-    font-weight: 700;
-}
+// Белый текст на баннере и в статистике.
 .white {
     color: @color-white;
 
@@ -146,9 +151,8 @@ h4 {
         color: inherit;
     }
 }
-.text-link:hover {
-    color: @color-main;
-}
+
+// Крестики в окне и корзине.
 .modal-close img,
 .cart-remove img {
     display: block;
@@ -160,10 +164,12 @@ h4 {
     filter: brightness(0) invert(1);
 }
 
+// Не даём плюсу сжаться рядом с длинным вопросом.
 .faq-question img {
     flex-shrink: 0;
 }
 
+// Выравниваем звезду по тексту.
 .service-popular img {
     vertical-align: middle;
 }

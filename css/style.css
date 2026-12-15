@@ -52,8 +52,7 @@ img {
 }
 h1,
 h2,
-h3,
-h4 {
+h3 {
   font-family: 'Dela Gothic One', sans-serif;
 }
 .section-heading {
@@ -121,19 +120,12 @@ h4 {
   color: #ffffff;
   background: #1aa89b;
 }
-.text-link {
-  color: #13877e;
-  font-weight: 700;
-}
 .white {
   color: #ffffff;
 }
 .white strong,
 .white span {
   color: inherit;
-}
-.text-link:hover {
-  color: #142b4a;
 }
 .modal-close img,
 .cart-remove img {
@@ -175,16 +167,6 @@ h4 {
   object-fit: contain;
   margin: 10px;
 }
-.logo-mark {
-  display: grid;
-  width: 38px;
-  height: 38px;
-  place-items: center;
-  color: #ffffff;
-  background: #1aa89b;
-  border-radius: 12px;
-  font-size: 20px;
-}
 .main-nav {
   display: flex;
   align-items: center;
@@ -217,11 +199,6 @@ h4 {
 .main-nav a:hover:after,
 .main-nav a.router-link-exact-active:after {
   transform: scaleX(1);
-}
-.header-actions {
-  display: flex;
-  align-items: center;
-  gap: 10px;
 }
 .profile-wrap {
   position: relative;
@@ -256,11 +233,9 @@ h4 {
   display: none;
   width: 44px;
   height: 44px;
-  color: #142b4a;
   background: #f4f7fb;
   border: 0;
   border-radius: 10px;
-  font-size: 22px;
 }
 .hero {
   position: relative;
@@ -303,29 +278,6 @@ h4 {
   flex-wrap: wrap;
   gap: 12px;
 }
-.hero-visual {
-  display: flex;
-  min-height: 330px;
-  align-items: center;
-  justify-content: center;
-  padding: 25px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.17);
-  border-radius: 28px;
-}
-.image-placeholder {
-  display: flex;
-  width: 100%;
-  min-height: 270px;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  color: #d5e5ee;
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.025));
-  border: 1px dashed rgba(255, 255, 255, 0.3);
-  border-radius: 18px;
-  text-align: center;
-}
 .stats-row {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -361,10 +313,8 @@ h4 {
   height: 48px;
   margin-bottom: 17px;
   place-items: center;
-  color: #13877e;
   background: #e7f7f4;
   border-radius: 14px;
-  font-size: 22px;
 }
 .feature-card h3 {
   margin: 0 0 8px;
@@ -649,14 +599,11 @@ h4 {
   flex: 0 0 32px;
   width: 32px;
   height: 32px;
-  color: #748297;
   background: #f1f4f8;
   border: 0;
   border-radius: 50%;
-  font-size: 20px;
 }
 .cart-remove:hover {
-  color: #ffffff;
   background: #d9534f;
 }
 .cart-discount-info {
@@ -804,10 +751,6 @@ h4 {
 .auth-switch button.active {
   color: #142b4a;
 }
-.auth-form-wrapper {
-  overflow: hidden;
-  transition: height 0.35s ease;
-}
 .modal-backdrop {
   position: fixed;
   z-index: 100;
@@ -844,15 +787,12 @@ h4 {
   right: 14px;
   width: 34px;
   height: 34px;
-  color: #748297;
   background: #f1f4f8;
   border: 0;
   border-radius: 50%;
-  font-size: 20px;
-  transition: color 0.25s ease, background 0.25s ease;
+  transition: background 0.25s ease;
 }
 .modal-close:hover {
-  color: #ffffff;
   background: #142b4a;
 }
 .modal-message {
@@ -912,20 +852,6 @@ h4 {
 .cta-band p {
   margin: 0;
   color: #cbd8e6;
-}
-.testimonial {
-  padding: 25px;
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 18px;
-}
-.testimonial p {
-  margin: 0 0 15px;
-  color: #536176;
-  font-size: 14px;
-}
-.testimonial strong {
-  color: #142b4a;
 }
 .faq-list {
   max-width: 850px;
@@ -1005,18 +931,9 @@ h4 {
     gap: 22px;
   }
 }
-.feature-card-hover {
-  border-color: #b9e6df;
-  box-shadow: 0 12px 30px rgba(20, 43, 74, 0.08);
-  transform: translateY(-3px);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-}
 @media (max-width: 900px) {
   .main-nav {
     gap: 15px;
-  }
-  .header-actions .btn {
-    display: none;
   }
   .hero-grid {
     grid-template-columns: 1fr 0.75fr;
@@ -1033,9 +950,6 @@ h4 {
   }
 }
 @media (max-width: 680px) {
-  .container {
-    width: calc(100% - 40px);
-  }
   .section {
     padding: 52px 0;
   }
@@ -1108,12 +1022,6 @@ h4 {
   .hero-grid {
     grid-template-columns: minmax(0, 1fr);
   }
-  .hero-visual {
-    min-height: 190px;
-  }
-  .image-placeholder {
-    min-height: 150px;
-  }
   .stats-row {
     gap: 10px;
   }
@@ -1141,9 +1049,6 @@ h4 {
   .catalog-top {
     align-items: flex-start;
     flex-direction: column;
-  }
-  .service-grid {
-    grid-template-columns: 1fr;
   }
   .service-card {
     min-height: 0;

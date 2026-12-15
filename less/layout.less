@@ -1,5 +1,6 @@
 @import "variables.less";
 
+// Фон и отступы первого блока на главной.
 .hero {
     position: relative;
     overflow: hidden;
@@ -7,6 +8,7 @@
     background-image: url("../media/heroBack.png");
 }
 
+// Оставляем место справа от текста для фоновой картинки.
 .hero-grid {
     position: relative;
     z-index: 1;
@@ -21,7 +23,7 @@
     margin: 0 0 20px;
     font-size: clamp(36px, 5vw, 58px);
     line-height: 1.08;
-    
+
 }
 
 .hero p {
@@ -31,6 +33,7 @@
     font-size: 17px;
 }
 
+// Подпись над главным заголовком.
 .hero-label {
     display: inline-block;
     margin-bottom: 18px;
@@ -42,37 +45,14 @@
     font-size: 12px;
 }
 
+// Кнопки каталога и консультации.
 .hero-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
 }
 
-.hero-visual {
-    display: flex;
-    min-height: 330px;
-    align-items: center;
-    justify-content: center;
-    padding: 25px;
-    background: rgba(255,255,255,.08);
-    border: 1px solid rgba(255,255,255,.17);
-    border-radius: 28px;
-}
-
-.image-placeholder {
-    display: flex;
-    width: 100%;
-    min-height: 270px;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-    color: #d5e5ee;
-    background: linear-gradient(145deg, rgba(255,255,255,.1), rgba(255,255,255,.025));
-    border: 1px dashed rgba(255,255,255,.3);
-    border-radius: 18px;
-    text-align: center;
-}
-
+// Три показателя под кнопками баннера.
 .stats-row {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -80,6 +60,7 @@
     margin-top: 40px;
 }
 
+// Один показатель с вертикальной линией.
 .stat-item {
     padding-left: 18px;
     border-left: 2px solid @color-accent;
@@ -95,12 +76,14 @@
     font-size: 12px;
 }
 
+// Сетка преимуществ и контактов.
 .feature-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
 
+// Карточка с иконкой, заголовком и описанием.
 .feature-card {
     padding: 25px;
     background: @color-white;
@@ -108,16 +91,15 @@
     border-radius: @radius-main;
 }
 
+// Цветная подложка под иконкой.
 .feature-icon {
     display: grid;
     width: 48px;
     height: 48px;
     margin-bottom: 17px;
     place-items: center;
-    color: @color-accent-dark;
     background: #e7f7f4;
     border-radius: 14px;
-    font-size: 22px;
 }
 
 .feature-card h3 {
@@ -132,6 +114,7 @@
     font-size: 14px;
 }
 
+// Нумеруем этапы работы по порядку.
 .steps-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -139,6 +122,7 @@
     counter-reset: step;
 }
 
+// Один этап работы.
 .step-card {
     padding: 22px;
     background: @color-bg;
@@ -146,6 +130,7 @@
     counter-increment: step;
 }
 
+// Показываем номер перед названием этапа.
 .step-card:before {
     display: block;
     margin-bottom: 20px;
@@ -167,6 +152,7 @@
     font-size: 13px;
 }
 
+// Верхняя часть каталога, контактов и страницы о платформе.
 .inner-hero {
     padding: 55px 0;
     background: #eaf1f7;

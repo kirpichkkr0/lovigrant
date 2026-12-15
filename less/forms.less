@@ -1,5 +1,6 @@
 @import "variables.less";
 
+// Подписи и поля в формах входа и поддержки.
 .form-field {
     margin-bottom: 15px;
 }
@@ -37,6 +38,7 @@
     resize: vertical;
 }
 
+// Ошибка под полем ввода.
 .form-error {
     display: block;
     margin-top: 5px;
@@ -44,11 +46,13 @@
     font-size: 11px;
 }
 
+// Пояснение под формой.
 .form-note {
     color: @color-muted;
     font-size: 12px;
 }
 
+// Переключатель между входом и регистрацией.
 .auth-switch {
     position: relative;
     display: flex;
@@ -58,6 +62,7 @@
     overflow: hidden;
 }
 
+// Белая подложка плавно переезжает под выбранную кнопку.
 .auth-switch-indicator {
     position: absolute;
     top: 4px;
@@ -70,6 +75,7 @@
     transition: left .35s ease;
 }
 
+// При регистрации сдвигаем подложку вправо.
 .auth-switch.register .auth-switch-indicator {
     left: 50%;
 }
@@ -87,9 +93,4 @@
 
 .auth-switch button.active {
     color: @color-main;
-}
-
-.auth-form-wrapper {
-    overflow: hidden;
-    transition: height .35s ease;
 }
