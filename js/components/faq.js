@@ -21,5 +21,15 @@ Vue.component('faq-list', {
             ]
         };
     },
-    template: '#faq-template'
+    template: `
+        <div class="faq-list">
+            <div class="faq-item" v-for="(item, index) in questions" :key="index">
+                <button class="faq-question" type="button">
+                    {{ item.q }}
+                    <img src="media/icons/plus.svg" width="20" height="20" alt="">
+                </button>
+                <div class="faq-answer">{{ item.a }}</div>
+            </div>
+        </div>
+    `
 });

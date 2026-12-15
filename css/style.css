@@ -135,6 +135,21 @@ h4 {
 .text-link:hover {
   color: #142b4a;
 }
+.modal-close img,
+.cart-remove img {
+  display: block;
+  margin: 0 auto;
+}
+.modal-close:hover img,
+.cart-remove:hover img {
+  filter: brightness(0) invert(1);
+}
+.faq-question img {
+  flex-shrink: 0;
+}
+.service-popular img {
+  vertical-align: middle;
+}
 .site-header {
   position: sticky;
   z-index: 20;
@@ -266,7 +281,6 @@ h4 {
   margin: 0 0 20px;
   font-size: clamp(36px, 5vw, 58px);
   line-height: 1.08;
-  letter-spacing: -1.5px;
 }
 .hero p {
   max-width: 610px;
@@ -1020,16 +1034,30 @@ h4 {
 }
 @media (max-width: 680px) {
   .container {
-    width: min(72%, 1180px);
+    width: calc(100% - 40px);
   }
   .section {
     padding: 52px 0;
   }
   .header-inner {
-    min-height: 68px;
+    min-height: 76px;
+    gap: 12px;
+    padding: 14px 0;
+  }
+  .logo img {
+    height: 36px;
+    margin: 0;
+  }
+  .profile-wrap .btn {
+    min-height: 44px;
+    padding: 0 14px;
+    font-size: 13px;
+    white-space: nowrap;
   }
   .menu-toggle {
-    display: block;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
   }
   .main-nav {
     position: absolute;
@@ -1039,8 +1067,8 @@ h4 {
     display: none;
     flex-direction: column;
     align-items: stretch;
-    gap: 0;
-    padding: 10px 20px 17px;
+    gap: 8px;
+    padding: 16px 20px 20px;
     background: #ffffff;
     border-bottom: 1px solid #e2e8f0;
   }
@@ -1050,14 +1078,35 @@ h4 {
   .main-nav a {
     padding: 12px 4px;
   }
-  .header-actions {
-    margin-left: auto;
+  .profile-menu {
+    display: grid;
+    gap: 8px;
+    padding: 12px;
+  }
+  .hero-actions,
+  .service-card-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .hero-actions .btn,
+  .service-card-actions .btn,
+  .cta-band .btn,
+  .center-block .btn {
+    width: 100%;
+    min-height: 50px;
+    padding: 12px 16px;
+    text-align: center;
   }
   .hero {
     padding: 55px 0;
   }
+  .hero h1 {
+    font-size: clamp(24px, 7vw, 36px);
+    overflow-wrap: anywhere;
+  }
   .hero-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .hero-visual {
     min-height: 190px;
@@ -1103,14 +1152,7 @@ h4 {
     align-items: flex-start;
     flex-direction: column;
   }
-  .service-card-bottom .btn {
-    width: 100%;
-  }
   .service-card-actions {
-    width: 100%;
-    flex-direction: column;
-  }
-  .service-card-actions .btn {
     width: 100%;
   }
   .cart-panel {
